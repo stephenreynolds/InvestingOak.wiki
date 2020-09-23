@@ -1,5 +1,6 @@
 * [Angular Documentation](https://angular.io/docs)
 * [ASP.NET Documentation](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-5.0)
+* [C# Tutorials](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/)
 * [HTML, CSS, JavaScript](https://www.w3schools.com/)
 * [Bootstrap](https://getbootstrap.com/docs/4.5/)
 * [Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
