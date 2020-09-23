@@ -4,4 +4,5 @@
 * [HTML, CSS, JavaScript](https://www.w3schools.com/)
 * [Bootstrap](https://getbootstrap.com/docs/4.5/)
 * [Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
+* [TradingView](https://www.tradingview.com/)
 * [Yahoo! Finance](https://finance.yahoo.com/)
