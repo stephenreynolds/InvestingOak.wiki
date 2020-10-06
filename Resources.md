@@ -2,6 +2,7 @@
 * [ASP.NET Documentation](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-5.0)
 * [Bootstrap](https://getbootstrap.com/docs/4.5/)
 * [C# Tutorials](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/)
+* [Git](https://try.github.io/)
 * [HTML, CSS, JavaScript](https://www.w3schools.com/)
 * [Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
 * [TradingView](https://www.tradingview.com/)
