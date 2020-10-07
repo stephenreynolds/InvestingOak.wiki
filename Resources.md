@@ -6,4 +6,5 @@
 * [HTML, CSS, JavaScript](https://www.w3schools.com/)
 * [Scrum Guide](https://www.scrumguides.org/scrum-guide.html)
 * [TradingView](https://www.tradingview.com/)
+* [TypeScript](https://www.typescriptlang.org/docs/)
 * [Yahoo! Finance](https://finance.yahoo.com/)
